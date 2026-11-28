@@ -37,7 +37,7 @@ Welcome to the official GitHub profile of **Volkan Dagli** and the **ITouch Syst
 Our research programme investigates **deterministic, constant-storage ($O(1)$ / 24-byte) procedural weight synthesis** via complex quadratic boundary dynamics ($f_c(z) = z^2 + c$), **machine-checked interactive theorem proving in Lean 4 (`0 sorry`)**, **computational number theory & discrete algebra**, **whole-brain neuromorphic connectomics**, and **intra-block fixed-point (`Q16.16`) smart contract security oracles**.
 
 ### 👥 Core Research Team & Co-Inventors
-* **Volkan Dagli** — *Corresponding Author, CTO* (Anadolu University & ITouch Systems, Cukurova University Technopark) · ORCID: [`0009-0000-1587-8703`](https://orcid.org/0009-0000-1587-8703) · [`@pCwOrM`](https://github.com/pCwOrM)
+* **Volkan Dagli** — *Corresponding Author, CTO* (Anadolu University & ITouch Systems, Cukurova University Technopark) · ORCID: [`0009-0000-1587-8703`](https://orcid.org/0009-0000-1587-8703) · [`@pCwOrM`](https://github.com/pCwOrM) · [dblp](https://dblp.org/pid/117/8590.html)
 * **Dr. Zerrin Dagli** — *Co-Author, Co-Inventor & Academic Coordinator* (Mersin University) · ORCID: [`0000-0001-9490-6425`](https://orcid.org/0000-0001-9490-6425) · [`@jesmaat`](https://github.com/jesmaat)
 * **Daghan Dagli** — *Co-Author, Co-Inventor & Connectome / Formal Verification Architect* (Toros University) · ORCID: [`0009-0003-2492-8313`](https://orcid.org/0009-0003-2492-8313) · [`@Lexovian`](https://github.com/Lexovian)
 * **Bekirhan Dagli** (*Managing Partner & CEO*, ITouch Systems) & **Semih Salar** (*Platform Engineering Lead*, ITouch Systems)
@@ -138,7 +138,7 @@ All monographs, formal Lean 4 specifications, and empirical datasets across the 
 
 ## 📬 Institutional Governance & Commercial Licensing
 * **Author Team & Academic Affiliations:**
-  * **Volkan Dagli:** Anadolu University · ORCID: [`0009-0000-1587-8703`](https://orcid.org/0009-0000-1587-8703) *(Corresponding Author, CTO)*
+  * **Volkan Dagli:** Anadolu University · ORCID: [`0009-0000-1587-8703`](https://orcid.org/0009-0000-1587-8703) · [dblp](https://dblp.org/pid/117/8590.html) *(Corresponding Author, CTO)*
   * **Dr. Zerrin Dagli:** Mersin University · ORCID: [`0000-0001-9490-6425`](https://orcid.org/0000-0001-9490-6425) *(Co-Author, Academic Coordinator)*
   * **Daghan Dagli:** Toros University · ORCID: [`0009-0003-2492-8313`](https://orcid.org/0009-0003-2492-8313) *(Co-Author)*
 * **Intellectual Property & Licensing Administration:**
