@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, formal proofs, or empirical datasets in your research, please cite our canonical works below."
 type: software
 title: "WERR & ITouch Systems Open-Science Research Corpus"
-abstract: "Complete research corpus encompassing Procedural Boundary Dynamics, Zero-Storage Neural Synthesis, Lean 4 Formal Verification, Whole-Brain Connectomics, and On-Chain EVM/Cairo Reflex Oracles."
+abstract: "Complete research corpus encompassing Procedural Boundary Dynamics, Constant-Storage Neural Synthesis, Lean 4 Formal Verification, Whole-Brain Connectomics, and On-Chain EVM/Cairo Reflex Oracles."
 authors:
   - family-names: "Dagli"
     given-names: "Volkan"
@@ -41,7 +41,7 @@ identifiers:
 keywords:
   - "procedural boundary dynamics"
   - "polynomial escape dynamics"
-  - "zero-storage neural synthesis"
+  - "constant-storage neural synthesis"
   - "lean4 formal verification"
   - "on-chain ai oracle"
   - "werr"
