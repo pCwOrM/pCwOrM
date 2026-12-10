@@ -8,7 +8,7 @@
 [![alphaXiv](https://img.shields.io/badge/alphaXiv-%40volkan--dagli_(9_Papers_%C2%B7_v2_Posters)-6d28d9.svg)](https://www.alphaxiv.org/@volkan-dagli)
 [![Elsevier SSRN](https://img.shields.io/badge/Elsevier_SSRN-7741559_%C2%B7_4_Papers-005a9c.svg?logo=elsevier&logoColor=white)](https://dx.doi.org/10.2139/ssrn.7741559)
 [![CERN Zenodo Corpus](https://img.shields.io/badge/CERN_Zenodo-24_Verified_Works_(22_DOIs)-024dad.svg)](https://doi.org/10.5281/zenodo.22774934)
-[![Hugging Face: WERR Lab](https://img.shields.io/badge/Hugging_Face-WERR_Lab_%C2%B7_8_Papers_%C2%B7_2_Models_%C2%B7_2_Datasets_%C2%B7_1_Space-FFD21E.svg?logo=huggingface&logoColor=black)](https://huggingface.co/werr-lab)
+[![Hugging Face: WERR Lab](https://img.shields.io/badge/Hugging_Face-WERR_Lab_%C2%B7_9_Papers_%C2%B7_2_Models_%C2%B7_2_Datasets_%C2%B7_1_Space-FFD21E.svg?logo=huggingface&logoColor=black)](https://huggingface.co/werr-lab)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Volkan_Dagli-4285F4.svg?logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=ix59bbkAAAAJ)
 [![Lean 4 Formal Verification](https://img.shields.io/badge/Lean_4-986_Theorems_(13_Suites_%C2%B7_0_sorry)-10b981.svg)](https://github.com/pCwOrM/fractal-neural-synthesis/blob/master/docs/LEAN4_ECOSYSTEM_PROOFS.md)
 [![NSF ICARM Leaderboard](https://img.shields.io/badge/NSF_ICARM_Leaderboard-230_Curves_%C2%B7_30x_%231_Gold-0ea5e9.svg)](https://elliptic-rank.icarm.cloud/user/114)
@@ -26,6 +26,10 @@
   <a href="https://rad.werr.io"><b>rad.werr.io</b></a> •
   <a href="https://pcworm.github.io/fractal-neural-synthesis/corpus.html"><b>3D Research Corpus (24 Works)</b></a>
 </p>
+
+| 📚 Scientific Corpus | 📐 Machine-Checked Lean 4 (`0 sorry`) | 🏆 Certified Mathematical Records | ⚖️ Patents & Live Infra |
+| :---: | :---: | :---: | :---: |
+| **24 Verified Works**<br/>22 CERN Zenodo DOIs · 9 Live arXiv (+2 `cs.LO`) · 4 SSRN | **986 Original Theorems**<br/>13 Suites · 67 Files · **2,564 Searchable** (`+1,578` Ref.) | **Erdős #30:** $h(N) \le \sqrt{N} + \frac{2\sqrt{2}}{3}N^{1/4} + 1$<br/>**ICARM:** 30× `#1` Gold (230 Curves) · **Schönhage:** `−377,890` Wires | **3 TÜRKPATENT Filings**<br/>`TR 2026/016285`, `016633`, `020266`<br/>Base Mainnet `$WERR` Verified |
 
 </div>
 
@@ -128,6 +132,7 @@ All monographs, formal Lean 4 specifications, and empirical datasets across the 
   * ✅ **[`yh-yao/awesome-edge-ai-agents#13`](https://github.com/yh-yao/awesome-edge-ai-agents/pull/13) & [`#16`](https://github.com/yh-yao/awesome-edge-ai-agents/pull/16):** Featured for both `werr` / `answerr` and `WerreduR` edge reflex engines.
   * ✅ **[`MartinuzziFrancesco/awesome-scientific-machine-learning#9`](https://github.com/MartinuzziFrancesco/awesome-scientific-machine-learning/pull/9) & [`#10`](https://github.com/MartinuzziFrancesco/awesome-scientific-machine-learning/pull/10):** Featured under *Model Discovery*.
   * ✅ **[`meta-introspector/lean-workers-union#2`](https://github.com/meta-introspector/lean-workers-union/pull/2):** Registered verified member (`gap-lean4-port`).
+  * ✅ **[`PrensesMTN/pico-dumen-hub#1`](https://github.com/PrensesMTN/pico-dumen-hub/pull/1):** Merged edge reflex control integration backed by Lean 4 (`13 theorems, 0 sorry`).
   * ✅ **Future AGI ([`future-agi/future-agi#4053`](https://github.com/future-agi/future-agi/issues/4053), [`#7676`](https://github.com/future-agi/future-agi/pull/7676) → Merged [`#8199`](https://github.com/future-agi/future-agi/pull/8199)):** Proposed and prototyped the deterministic `SymbolicMath` exact-arithmetic function evaluator; credited upstream in merged PR `#8199` (*"This builds on the proposal in #4053 and #7676 by @pCwOrM, without adding a dependency. Thanks for the idea and the test cases."*, commit `f48f331e`).
   * ✅ **Jev Ecosystem & Agentic Benchmarks:** Listed on [`boyuh/Awesome-Jev`](https://github.com/boyuh/Awesome-Jev) (ICT-CAS Survey) & [`awesome-jev#69`](https://github.com/hellogumbo/awesome-jev/issues/69) / `madewithjev`; **100% (49/49)** on [WindTunnel WebMCP (`3.35 ms`, `constant-storage`)](https://github.com/nekuda-ai/WindTunnel/issues/25); **100% Tool Schema Adherence (`0.38 ms`)** on [Sierra Tau-Bench](https://github.com/sierra-research/tau-bench/issues/95); **23.74** on [JevBench v1.4.1 (`7.32 ms`)](https://github.com/fstandhartinger/jevbench/issues/10); **38.0× speedup** on [Jevenator 2](https://github.com/mmastrac/jevenator2/issues/1).
   * ✅ **Independent External Audit (`fractal-neural-synthesis#9` — `Moissanite-Labs`):** Clean-room external verification of Paper 1 v4.0 (`arXiv:2611.32393`), adding an exact log-free $\mathbb{Z}/\mathbb{Q}$ escape kernel, `float64` $\ell \ge 15$ boundary audit, and **zero-readout Procedural `SU(2)` Cayley Transport** on non-Abelian $A_5$ (**`92.38% ± 5.16%`**, **`+22.88` to `+52.38 pp`** over `SHA-256` & Fourier baselines, $p = 0.0016$).
@@ -170,4 +175,4 @@ All monographs, formal Lean 4 specifications, and empirical datasets across the 
 * **Corporate Governance (ITouch Systems):**
   * **Volkan Dagli:** Partner & Chief Technology Officer (CTO)
   * **Bekirhan Dagli:** Managing Partner & Chief Executive Officer (CEO)
-* **Official Contacts:** `ask@answerr.me` · `vdagli@aof.anadolu.edu.tr` · `contact@werracle.com`
+* **Official Contacts:** `ask@answerr.me` · `contact@werracle.com`
